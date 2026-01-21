@@ -1,0 +1,109 @@
+{
+  "visual_identity": {
+    "color_palette": ["#1F2937", "#3B82F6", "#10B981", "#F59E0B", "#EF4444"],
+    "typography": {
+      "font_family": "Inter, system-ui, sans-serif",
+      "weight": "400-700",
+      "style": "clean_modern"
+    },
+    "composition_rules": {
+      "rule_of_thirds": true,
+      "balance": "asymmetric",
+      "focus_point": "golden_ratio",
+      "negative_space": "moderate"
+    },
+    "lighting_style": {
+      "type": "mixed",
+      "direction": "dramatic",
+      "intensity": "medium",
+      "time_of_day": "golden_hour"
+    },
+    "aesthetic_principles": [
+      "minimalism",
+      "bold_contrast",
+      "professional_polish",
+      "technical_precision"
+    ],
+    "artistic_influences": [
+      "corporate_photography",
+      "cinematic_portraiture",
+      "minimalist_design"
+    ]
+  },
+  "character_profiles": [
+    {
+      "name": "tech_professional",
+      "physical_traits": {
+        "age_range": "28-35",
+        "gender": "non_binary",
+        "ethnicity": "mixed_heritage",
+        "distinctive_features": ["glasses", "subtle_smile", "confident_posture"],
+        "body_type": "athletic",
+        "height": "average",
+        "build": "athletic"
+      },
+      "clothing_style": {
+        "primary_colors": ["navy", "gray", "white", "black"],
+        "style": "business_casual",
+        "accessories": ["smart_watch", "minimalist_jewelry"],
+        "consistency_rules": ["clean_appearance", "modern_tailoring", "subtle_branding"]
+      },
+      "personality": {
+        "expression_style": "confident_thoughtful",
+        "posture": "upright_confident",
+        "gaze_direction": "direct_friendly"
+      }
+    }
+  ],
+  "scene_templates": [
+    {
+      "name": "tech_office_environment",
+      "environment": {
+        "setting": "indoor",
+        "location_type": "modern_office",
+        "atmosphere": "professional_innovative"
+      },
+      "composition": {
+        "shot_type": "medium",
+        "angle": "eye_level",
+        "background": "focused_blur"
+      },
+      "props": ["laptop", "coffee", "notebook", "headphones"],
+      "lighting_setup": {
+        "key_light": "soft_natural_window",
+        "fill_light": "subtle_ambient",
+        "back_light": "gentle_rim",
+        "ambient": "cool_neutral"
+      }
+    }
+  ],
+  "technical_settings": {
+    "model": "gpt-image-1.5",
+    "aspect_ratio": "16:9",
+    "quality_preset": "ultra_detailed",
+    "output_format": "png",
+    "resolution": {
+      "width": 2048,
+      "height": 1152
+    },
+    "style_consistency": {
+      "seed_management": true,
+      "reference_strength": 0.85,
+      "variation_tolerance": 0.15
+    }
+  },
+  "prompt_engineering": {
+    "structure_template": "Professional corporate headshot of [SUBJECT] in [ENVIRONMENT] with [LIGHTING] and [STYLE_DETAILS]",
+    "negative_prompts": ["low_quality", "blurry", "distorted_features", "unprofessional"],
+    "enhancement_keywords": ["photorealistic", "detailed", "cinematic_lighting", "8k_quality", "professional_portrait"],
+    "consistency_modifiers": ["maintain_character_identity", "preserve_style_consistency", "corporate_aesthetic"]
+  },
+  "metadata": {
+    "created_date": "2026-01-21",
+    "last_updated": "2026-01-21",
+    "version": "1.0",
+    "author": "ai_image_system",
+    "tags": ["tech", "corporate", "professional", "modern"],
+    "description": "Professional technology brand style guide for consistent corporate imagery"
+  }
+}

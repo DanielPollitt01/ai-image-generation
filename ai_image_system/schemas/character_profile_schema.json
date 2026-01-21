@@ -1,0 +1,217 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Character Profile Schema",
+  "description": "JSON schema for validating character profiles for consistent AI image generation",
+  "type": "object",
+  "required": ["character_name", "character_id", "visual_consistency"],
+  "properties": {
+    "character_name": {
+      "type": "string",
+      "description": "Human-readable name for the character"
+    },
+    "character_id": {
+      "type": "string",
+      "pattern": "^[a-zA-Z0-9_-]+$",
+      "description": "Unique identifier for the character (alphanumeric, underscore, hyphen only)"
+    },
+    "visual_consistency": {
+      "type": "object",
+      "required": ["facial_features", "hair", "body_type"],
+      "properties": {
+        "facial_features": {
+          "type": "object",
+          "properties": {
+            "face_shape": {
+              "type": "string",
+              "enum": ["oval", "round", "square", "heart"]
+            },
+            "eye_color": {
+              "type": "string",
+              "enum": ["blue", "brown", "green", "hazel", "gray"]
+            },
+            "eye_shape": {
+              "type": "string",
+              "enum": ["almond", "round", "hooded", "monolid"]
+            },
+            "nose_type": {
+              "type": "string",
+              "enum": ["straight", "aquiline", "button", "wide"]
+            },
+            "mouth_shape": {
+              "type": "string",
+              "enum": ["full", "thin", "wide", "small"]
+            },
+            "jawline": {
+              "type": "string",
+              "enum": ["defined", "soft", "angular", "rounded"]
+            }
+          }
+        },
+        "hair": {
+          "type": "object",
+          "properties": {
+            "color": {
+              "type": "string",
+              "enum": ["natural_blonde", "dark_brown", "black", "red", "gray"]
+            },
+            "style": {
+              "type": "string",
+              "enum": ["short", "medium", "long", "buzzed", "styled"]
+            },
+            "texture": {
+              "type": "string",
+              "enum": ["straight", "wavy", "curly", "coily"]
+            },
+            "consistency_notes": {
+              "type": "array",
+              "items": {"type": "string"}
+            }
+          }
+        },
+        "body_type": {
+          "type": "object",
+          "properties": {
+            "height": {
+              "type": "string",
+              "enum": ["tall", "average", "short"]
+            },
+            "build": {
+              "type": "string",
+              "enum": ["slender", "athletic", "stocky", "muscular"]
+            },
+            "posture": {
+              "type": "string",
+              "enum": ["upright", "relaxed", "confident", "casual"]
+            }
+          }
+        },
+        "age_appearance": {
+          "type": "object",
+          "properties": {
+            "age_range": {
+              "type": "string",
+              "pattern": "^[0-9]+-[0-9]+$"
+            },
+            "aging_consistency": {"type": "string"}
+          }
+        }
+      }
+    },
+    "clothing_consistency": {
+      "type": "object",
+      "properties": {
+        "style_preference": {
+          "type": "string",
+          "enum": ["casual", "formal", "business", "sporty", "artistic"]
+        },
+        "color_palette": {
+          "type": "array",
+          "items": {"type": "string"},
+          "minItems": 1
+        },
+        "signature_items": {
+          "type": "array",
+          "items": {"type": "string"}
+        },
+        "avoid_items": {
+          "type": "array",
+          "items": {"type": "string"}
+        },
+        "seasonal_adaptations": {
+          "type": "object",
+          "properties": {
+            "warm_weather": {
+              "type": "array",
+              "items": {"type": "string"}
+            },
+            "cold_weather": {
+              "type": "array",
+              "items": {"type": "string"}
+            }
+          }
+        }
+      }
+    },
+    "personality_expressions": {
+      "type": "object",
+      "properties": {
+        "default_expression": {
+          "type": "string",
+          "enum": ["confident", "approachable", "thoughtful", "energetic"]
+        },
+        "emotional_range": {
+          "type": "array",
+          "items": {"type": "string"}
+        },
+        "body_language": {
+          "type": "object",
+          "properties": {
+            "hand_position": {"type": "string"},
+            "shoulder_position": {"type": "string"},
+            "overall_demeanor": {"type": "string"}
+          }
+        }
+      }
+    },
+    "scene_integration": {
+      "type": "object",
+      "properties": {
+        "environmental_adaptation": {
+          "type": "object",
+          "properties": {
+            "indoor_settings": {"type": "string"},
+            "outdoor_settings": {"type": "string"},
+            "professional_settings": {"type": "string"}
+          }
+        },
+        "interaction_consistency": {
+          "type": "object",
+          "properties": {
+            "with_objects": {"type": "string"},
+            "with_people": {"type": "string"},
+            "alone": {"type": "string"}
+          }
+        }
+      }
+    },
+    "technical_specifications": {
+      "type": "object",
+      "properties": {
+        "reference_images": {
+          "type": "array",
+          "items": {"type": "string"}
+        },
+        "key_features_to_maintain": {
+          "type": "array",
+          "items": {"type": "string"}
+        },
+        "features_to_avoid": {
+          "type": "array",
+          "items": {"type": "string"}
+        },
+        "consistency_strength": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "variation_tolerance": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      }
+    },
+    "metadata": {
+      "type": "object",
+      "required": ["created_date", "version"],
+      "properties": {
+        "created_date": {"type": "string", "format": "date"},
+        "last_updated": {"type": "string", "format": "date"},
+        "version": {"type": "string"},
+        "usage_count": {"type": "integer", "minimum": 0},
+        "success_rate": {"type": "number", "minimum": 0, "maximum": 1},
+        "notes": {"type": "string"}
+      }
+    }
+  }
+}

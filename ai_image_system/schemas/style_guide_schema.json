@@ -1,0 +1,199 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AI Image Style Guide Schema",
+  "description": "JSON schema for validating AI image generation style guides",
+  "type": "object",
+  "required": ["visual_identity", "technical_settings", "metadata"],
+  "properties": {
+    "visual_identity": {
+      "type": "object",
+      "required": ["color_palette", "typography", "composition_rules", "lighting_style"],
+      "properties": {
+        "color_palette": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^#[0-9A-Fa-f]{6}$"
+          },
+          "minItems": 1,
+          "description": "Hex color codes for the color palette"
+        },
+        "typography": {
+          "type": "object",
+          "required": ["font_family", "weight"],
+          "properties": {
+            "font_family": {"type": "string"},
+            "weight": {"type": "string"},
+            "style": {"type": "string"}
+          }
+        },
+        "composition_rules": {
+          "type": "object",
+          "properties": {
+            "rule_of_thirds": {"type": "boolean"},
+            "balance": {"type": "string", "enum": ["symmetric", "asymmetric"]},
+            "focus_point": {"type": "string", "enum": ["center", "golden_ratio"]},
+            "negative_space": {"type": "string", "enum": ["minimal", "moderate", "extensive"]}
+          }
+        },
+        "lighting_style": {
+          "type": "object",
+          "properties": {
+            "type": {"type": "string", "enum": ["natural", "artificial", "mixed"]},
+            "direction": {"type": "string", "enum": ["front", "back", "side", "dramatic"]},
+            "intensity": {"type": "string", "enum": ["soft", "medium", "hard"]},
+            "time_of_day": {"type": "string", "enum": ["golden_hour", "midday", "blue_hour", "night"]}
+          }
+        },
+        "aesthetic_principles": {
+          "type": "array",
+          "items": {"type": "string"}
+        },
+        "artistic_influences": {
+          "type": "array",
+          "items": {"type": "string"}
+        }
+      }
+    },
+    "character_profiles": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/character_profile"
+      }
+    },
+    "scene_templates": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/scene_template"
+      }
+    },
+    "technical_settings": {
+      "type": "object",
+      "required": ["model", "aspect_ratio", "quality_preset"],
+      "properties": {
+        "model": {"type": "string"},
+        "aspect_ratio": {"type": "string"},
+        "quality_preset": {"type": "string"},
+        "output_format": {"type": "string", "enum": ["png", "jpg", "webp"]},
+        "resolution": {
+          "type": "object",
+          "properties": {
+            "width": {"type": "integer", "minimum": 1},
+            "height": {"type": "integer", "minimum": 1}
+          }
+        },
+        "style_consistency": {
+          "type": "object",
+          "properties": {
+            "seed_management": {"type": "boolean"},
+            "reference_strength": {"type": "number", "minimum": 0, "maximum": 1},
+            "variation_tolerance": {"type": "number", "minimum": 0, "maximum": 1}
+          }
+        }
+      }
+    },
+    "prompt_engineering": {
+      "type": "object",
+      "properties": {
+        "structure_template": {"type": "string"},
+        "negative_prompts": {
+          "type": "array",
+          "items": {"type": "string"}
+        },
+        "enhancement_keywords": {
+          "type": "array",
+          "items": {"type": "string"}
+        },
+        "consistency_modifiers": {
+          "type": "array",
+          "items": {"type": "string"}
+        }
+      }
+    },
+    "metadata": {
+      "type": "object",
+      "required": ["created_date", "version", "author"],
+      "properties": {
+        "created_date": {"type": "string", "format": "date"},
+        "last_updated": {"type": "string", "format": "date"},
+        "version": {"type": "string"},
+        "author": {"type": "string"},
+        "tags": {
+          "type": "array",
+          "items": {"type": "string"}
+        },
+        "description": {"type": "string"}
+      }
+    }
+  },
+  "$defs": {
+    "character_profile": {
+      "type": "object",
+      "required": ["name", "physical_traits"],
+      "properties": {
+        "name": {"type": "string"},
+        "physical_traits": {
+          "type": "object",
+          "properties": {
+            "age_range": {"type": "string"},
+            "gender": {"type": "string", "enum": ["male", "female", "non_binary"]},
+            "ethnicity": {"type": "string"},
+            "distinctive_features": {
+              "type": "array",
+              "items": {"type": "string"}
+            }
+          }
+        },
+        "clothing_style": {
+          "type": "object",
+          "properties": {
+            "primary_colors": {
+              "type": "array",
+              "items": {"type": "string"}
+            },
+            "style": {"type": "string"},
+            "accessories": {
+              "type": "array",
+              "items": {"type": "string"}
+            }
+          }
+        },
+        "personality": {
+          "type": "object",
+          "properties": {
+            "expression_style": {"type": "string"},
+            "posture": {"type": "string"},
+            "gaze_direction": {"type": "string"}
+          }
+        }
+      }
+    },
+    "scene_template": {
+      "type": "object",
+      "required": ["name", "environment"],
+      "properties": {
+        "name": {"type": "string"},
+        "environment": {
+          "type": "object",
+          "properties": {
+            "setting": {"type": "string"},
+            "location_type": {"type": "string"},
+            "atmosphere": {"type": "string"}
+          }
+        },
+        "composition": {
+          "type": "object",
+          "properties": {
+            "shot_type": {"type": "string"},
+            "angle": {"type": "string"},
+            "background": {"type": "string"}
+          }
+        },
+        "props": {
+          "type": "array",
+          "items": {"type": "string"}
+        }
+      }
+    }
+  }
+}

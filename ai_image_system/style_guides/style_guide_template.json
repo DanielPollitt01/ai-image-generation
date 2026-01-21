@@ -1,0 +1,110 @@
+{
+  "visual_identity": {
+    "color_palette": ["#hex", "#hex", "#hex"],
+    "typography": {
+      "font_family": "...",
+      "weight": "...",
+      "style": "..."
+    },
+    "composition_rules": {
+      "rule_of_thirds": true,
+      "balance": "symmetric|asymmetric",
+      "focus_point": "center|golden_ratio",
+      "negative_space": "minimal|moderate|extensive"
+    },
+    "lighting_style": {
+      "type": "natural|artificial|mixed",
+      "direction": "front|back|side|dramatic",
+      "intensity": "soft|medium|hard",
+      "time_of_day": "golden_hour|midday|blue_hour|night"
+    },
+    "aesthetic_principles": [
+      "minimalism",
+      "bold_contrast",
+      "organic_shapes",
+      "geometric_precision"
+    ],
+    "artistic_influences": [
+      "photorealistic",
+      "impressionistic",
+      "cinematic",
+      "documentary"
+    ]
+  },
+  "character_profiles": [
+    {
+      "name": "character_name",
+      "physical_traits": {
+        "age_range": "25-35",
+        "gender": "male|female|non_binary",
+        "ethnicity": "...",
+        "distinctive_features": ["...", "..."],
+        "body_type": "...",
+        "height": "tall|average|short",
+        "build": "slender|athletic|stocky"
+      },
+      "clothing_style": {
+        "primary_colors": ["...", "..."],
+        "style": "casual|formal|business|sporty",
+        "accessories": ["...", "..."],
+        "consistency_rules": ["always_wears_watch", "prefers_blue_tones"]
+      },
+      "personality": {
+        "expression_style": "confident|thoughtful|energetic|calm",
+        "posture": "upright|relaxed|dynamic",
+        "gaze_direction": "direct|averted|dreamy"
+      }
+    }
+  ],
+  "scene_templates": [
+    {
+      "name": "template_name",
+      "environment": {
+        "setting": "indoor|outdoor|urban|natural",
+        "location_type": "office|cafe|park|studio",
+        "atmosphere": "professional|casual|intimate|energetic"
+      },
+      "composition": {
+        "shot_type": "close_up|medium|wide|establishing",
+        "angle": "eye_level|low_angle|high_angle|dutch",
+        "background": "minimal|detailed|blurred|focused"
+      },
+      "props": ["...", "..."],
+      "lighting_setup": {
+        "key_light": "soft_main|dramatic_side",
+        "fill_light": "subtle|none",
+        "back_light": "rim|none",
+        "ambient": "warm|cool|neutral"
+      }
+    }
+  ],
+  "technical_settings": {
+    "model": "gpt-image-1.5",
+    "aspect_ratio": "16:9",
+    "quality_preset": "ultra_detailed",
+    "output_format": "png",
+    "resolution": {
+      "width": 2048,
+      "height": 1152
+    },
+    "style_consistency": {
+      "seed_management": true,
+      "reference_strength": 0.8,
+      "variation_tolerance": 0.2
+    }
+  },
+  "prompt_engineering": {
+    "structure_template": "Describe the [SCENE] with [CHARACTER] following [STYLE_GUIDELINES]",
+    "negative_prompts": ["low_quality", "blurry", "distorted_features"],
+    "enhancement_keywords": ["photorealistic", "detailed", "cinematic_lighting", "8k_quality"],
+    "consistency_modifiers": ["maintain_character_identity", "preserve_style_consistency"]
+  },
+  "metadata": {
+    "created_date": "2026-01-21",
+    "last_updated": "2026-01-21",
+    "version": "1.0",
+    "author": "ai_image_system",
+    "tags": ["brand", "consistent_style", "character_focused"],
+    "description": "Style guide for maintaining visual consistency across AI-generated images"
+  }
+}

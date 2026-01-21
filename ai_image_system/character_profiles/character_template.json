@@ -1,0 +1,75 @@
+{
+  "character_name": "protagonist_name",
+  "character_id": "unique_character_identifier",
+  "visual_consistency": {
+    "facial_features": {
+      "face_shape": "oval|round|square|heart",
+      "eye_color": "blue|brown|green|hazel|gray",
+      "eye_shape": "almond|round|hooded|monolid",
+      "nose_type": "straight|aquiline|button|wide",
+      "mouth_shape": "full|thin|wide|small",
+      "jawline": "defined|soft|angular|rounded"
+    },
+    "hair": {
+      "color": "natural_blonde|dark_brown|black|red|gray",
+      "style": "short|medium|long|buzzed|styled",
+      "texture": "straight|wavy|curly|coily",
+      "consistency_notes": "always_parted_left", "slightly_messy"
+    },
+    "body_type": {
+      "height": "tall|average|short",
+      "build": "slender|athletic|stocky|muscular",
+      "posture": "upright|relaxed|confident|casual"
+    },
+    "age_appearance": {
+      "age_range": "25-35",
+      "aging_consistency": "maintain_same_across_scenes"
+    }
+  },
+  "clothing_consistency": {
+    "style_preference": "casual|formal|business|sporty|artistic",
+    "color_palette": ["navy", "gray", "white", "black"],
+    "signature_items": ["leather_watch", "silver_ring"],
+    "avoid_items": ["bright_colors", "logos", "patterns"],
+    "seasonal_adaptations": {
+      "warm_weather": ["light_fabrics", "short_sleeves"],
+      "cold_weather": ["layers", "dark_colors", "jackets"]
+    }
+  },
+  "personality_expressions": {
+    "default_expression": "confident|approachable|thoughtful|energetic",
+    "emotional_range": ["subtle_smile", "focused_gaze", "relaxed_calm"],
+    "body_language": {
+      "hand_position": "natural_at_sides|gesturing|in_pockets",
+      "shoulder_position": "relaxed|back|forward",
+      "overall_demeanor": "confident|approachable|professional"
+    }
+  },
+  "scene_integration": {
+    "environmental_adaptation": {
+      "indoor_settings": "natural_lighting_preference",
+      "outdoor_settings": "golden_hour_optimal",
+      "professional_settings": "business_appropriate"
+    },
+    "interaction_consistency": {
+      "with_objects": "natural_handling",
+      "with_people": "confident_engagement",
+      "alone": "comfortable_posture"
+    }
+  },
+  "technical_specifications": {
+    "reference_images": ["path_to_approved_reference.jpg"],
+    "key_features_to_maintain": ["distinctive_scar", "eye_color", "hairstyle"],
+    "features_to_avoid": ["changing_hair_color", "altering_face_shape"],
+    "consistency_strength": 0.9,
+    "variation_tolerance": 0.1
+  },
+  "metadata": {
+    "created_date": "2026-01-21",
+    "last_updated": "2026-01-21",
+    "version": "1.0",
+    "usage_count": 0,
+    "success_rate": 0.0,
+    "notes": "Character profile for maintaining consistent visual identity across scenes"
+  }
+}

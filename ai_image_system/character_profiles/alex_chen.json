@@ -1,0 +1,75 @@
+{
+  "character_name": "alex_chen",
+  "character_id": "alex_chen_tech_pro",
+  "visual_consistency": {
+    "facial_features": {
+      "face_shape": "oval",
+      "eye_color": "brown",
+      "eye_shape": "almond",
+      "nose_type": "straight",
+      "mouth_shape": "full",
+      "jawline": "defined"
+    },
+    "hair": {
+      "color": "dark_brown",
+      "style": "short",
+      "texture": "straight",
+      "consistency_notes": ["clean_cut", "slightly_messy_top", "always_neat_sides"]
+    },
+    "body_type": {
+      "height": "average",
+      "build": "athletic",
+      "posture": "confident"
+    },
+    "age_appearance": {
+      "age_range": "28-35",
+      "aging_consistency": "maintain_same_across_scenes"
+    }
+  },
+  "clothing_consistency": {
+    "style_preference": "business_casual",
+    "color_palette": ["navy", "gray", "white", "black", "light_blue"],
+    "signature_items": ["apple_watch", "silver_ring", "minimalist_necklace"],
+    "avoid_items": ["bright_colors", "large_logos", "distressed_clothing"],
+    "seasonal_adaptations": {
+      "warm_weather": ["light_fabrics", "short_sleeves", "breathable_materials"],
+      "cold_weather": ["layers", "darker_colors", "professional_jackets"]
+    }
+  },
+  "personality_expressions": {
+    "default_expression": "confident_approachable",
+    "emotional_range": ["subtle_smile", "focused_gaze", "relaxed_calm", "thoughtful_concentration"],
+    "body_language": {
+      "hand_position": "natural_at_sides|gesturing_naturally",
+      "shoulder_position": "relaxed_back",
+      "overall_demeanor": "confident_approachable_professional"
+    }
+  },
+  "scene_integration": {
+    "environmental_adaptation": {
+      "indoor_settings": "natural_lighting_preference_office_environment",
+      "outdoor_settings": "golden_hour_optimal_urban_settings",
+      "professional_settings": "business_appropriate_confident_demeanor"
+    },
+    "interaction_consistency": {
+      "with_objects": "natural_handling_technology_focused",
+      "with_people": "confident_engagement_approachable_manner",
+      "alone": "comfortable_posture_natural_presence"
+    }
+  },
+  "technical_specifications": {
+    "reference_images": ["tech_professional_reference.jpg"],
+    "key_features_to_maintain": ["distinctive_glasses", "eye_color", "hairstyle", "confident_expression"],
+    "features_to_avoid": ["changing_hair_color", "altering_face_shape", "unnatural_poses"],
+    "consistency_strength": 0.9,
+    "variation_tolerance": 0.1
+  },
+  "metadata": {
+    "created_date": "2026-01-21",
+    "last_updated": "2026-01-21",
+    "version": "1.0",
+    "usage_count": 0,
+    "success_rate": 0.0,
+    "notes": "Tech professional character profile - Alex Chen. Focus on modern, approachable, confident professional appearance with technology emphasis."
+  }
+}

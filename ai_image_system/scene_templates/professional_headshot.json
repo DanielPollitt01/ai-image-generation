@@ -1,0 +1,81 @@
+{
+  "template_name": "professional_headshot",
+  "template_id": "prof_headshot_001",
+  "description": "Professional business portrait suitable for corporate profiles, LinkedIn, and team pages",
+  "scene_composition": {
+    "shot_type": "medium_close_up",
+    "framing": "head_and_shoulders",
+    "background_style": "professional_blurred|solid_color|office_environment",
+    "lighting_setup": {
+      "main_light": "soft_key_light_45_degrees",
+      "fill_light": "subtle_fill_light_30_percent",
+      "back_light": "gentle_rim_light",
+      "overall_quality": "professional_portrait_lighting"
+    }
+  },
+  "environmental_settings": {
+    "location_types": ["office", "studio", "modern_workspace"],
+    "background_elements": {
+      "corporate": ["bookshelf", "office_window", "professional_art"],
+      "studio": ["solid_background", "gradient", "subtle_texture"],
+      "workspace": ["clean_desk", "minimal_distraction", "professional_setting"]
+    },
+    "atmosphere": "professional|approachable|confident|trustworthy"
+  },
+  "subject_positioning": {
+    "pose": "shoulders_square|slight_angle|confident_posture",
+    "gaze_direction": "direct_to_camera|slightly_off_camera",
+    "facial_expression": "professional_smile|confident_neutral|approachable_warmth",
+    "body_language": "open|engaged|professional_confidence"
+  },
+  "styling_guidelines": {
+    "clothing": {
+      "business_formal": ["suit_jacket", "dress_shirt", "conservative_tie"],
+      "business_casual": ["blazer", "button_down", "professional_sweater"],
+      "corporate_modern": ["smart_casual", "solid_colors", "minimal_patterns"]
+    },
+    "grooming": "professional|well_kept|natural",
+    "accessories": "minimal|professional|tasteful"
+  },
+  "technical_specifications": {
+    "aspect_ratio": "4:5",
+    "resolution": {
+      "width": 2048,
+      "height": 2560
+    },
+    "depth_of_field": "shallow_background_blur",
+    "color_grading": "professional_warm_tones",
+    "quality_level": "high_detail|sharp_focus|professional_grade"
+  },
+  "prompt_structure": {
+    "base_prompt": "Professional headshot of [SUBJECT] in [ENVIRONMENT] with [LIGHTING] and [STYLE]",
+    "modifiers": [
+      "corporate_portrait_style",
+      "professional_business_photography",
+      "high_resolution_portrait",
+      "studio_lighting_quality"
+    ],
+    "negative_prompts": [
+      "casual_attire",
+      "distracting_background",
+      "harsh_lighting",
+      "unprofessional_presentation"
+    ]
+  },
+  "use_cases": [
+    "corporate_website_profiles",
+    "LinkedIn_professional_photos",
+    "team_member_directories",
+    "press_kit_photos",
+    "company_internal_directory"
+  ],
+  "metadata": {
+    "created_date": "2026-01-21",
+    "last_updated": "2026-01-21",
+    "version": "1.0",
+    "usage_count": 0,
+    "success_rate": 0.0,
+    "tags": ["professional", "corporate", "headshot", "business"],
+    "compatibility": ["gpt-image-1.5", "dall-e-3"]
+  }
+}

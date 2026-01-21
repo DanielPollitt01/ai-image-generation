@@ -1,0 +1,82 @@
+{
+  "template_name": "lifestyle_casual_scene",
+  "template_id": "lifestyle_casual_001",
+  "description": "Casual lifestyle scene depicting everyday moments in natural settings",
+  "scene_composition": {
+    "shot_type": "medium_shot",
+    "framing": "waist_up_with_environment",
+    "background_style": "natural_environment|authentic_location|lived_in_space",
+    "lighting_setup": {
+      "main_light": "natural_window_light|soft_outdoor",
+      "fill_light": "ambient_reflections",
+      "back_light": "natural_rim_from_sun",
+      "overall_quality": "natural_candid_lighting"
+    }
+  },
+  "environmental_settings": {
+    "location_types": ["cafe", "park", "home_interior", "urban_street", "beach"],
+    "background_elements": {
+      "cafe": ["warm_lighting", "coffee_cups", "blurry_patrons", "cozy_atmosphere"],
+      "park": ["green_trees", "natural_light", "benches", "pathways"],
+      "home": ["comfortable_furniture", "personal_items", "warm_colors", "lived_in_feel"],
+      "urban": ["city_background", "architecture", "street_elements", "urban_energy"]
+    },
+    "atmosphere": "authentic|relaxed|approachable|genuine"
+  },
+  "subject_positioning": {
+    "pose": "natural_casual|relaxed|authentic_moment",
+    "gaze_direction": "natural_engagement|environment_aware|candid_expression",
+    "facial_expression": "genuine_smile|natural_thoughtfulness|relaxed_contentment",
+    "body_language": "comfortable|authentic|natural_posture"
+  },
+  "styling_guidelines": {
+    "clothing": {
+      "casual_comfortable": ["everyday_attire", "comfortable_fabrics", "personal_style"],
+      "seasonal_appropriate": ["weather_suitable", "layered_if_needed", "natural_colors"],
+      "authentic_style": ["reflects_personality", "not_staged", "genuine_appearance"]
+    },
+    "grooming": "natural|authentic|approachable",
+    "accessories": "personal_items|everyday_objects|meaningful_details"
+  },
+  "technical_specifications": {
+    "aspect_ratio": "16:9",
+    "resolution": {
+      "width": 2048,
+      "height": 1152
+    },
+    "depth_of_field": "moderate_separation",
+    "color_grading": "warm_natural_tones",
+    "quality_level": "natural_light|authentic_feel|candid_quality"
+  },
+  "prompt_structure": {
+    "base_prompt": "Lifestyle photo of [SUBJECT] in [ENVIRONMENT] with [ACTIVITY] and [MOOD]",
+    "modifiers": [
+      "candid_lifestyle_photography",
+      "natural_captured_moment",
+      "authentic_everyday_scene",
+      "environmental_portrait_style"
+    ],
+    "negative_prompts": [
+      "staged_posing",
+      "studio_lighting",
+      "artificial_background",
+      "forced_expressions"
+    ]
+  },
+  "use_cases": [
+    "social_media_content",
+    "brand_lifestyle_imagery",
+    "blog_feature_photos",
+    "personal_portfolio",
+    "storytelling_visuals"
+  ],
+  "metadata": {
+    "created_date": "2026-01-21",
+    "last_updated": "2026-01-21",
+    "version": "1.0",
+    "usage_count": 0,
+    "success_rate": 0.0,
+    "tags": ["lifestyle", "casual", "authentic", "natural"],
+    "compatibility": ["gpt-image-1.5", "dall-e-3"]
+  }
+}
