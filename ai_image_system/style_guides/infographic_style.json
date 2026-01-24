@@ -1,0 +1,74 @@
+{
+  "visual_identity": {
+    "color_palette": ["#3B82F6", "#F59E0B", "#10B981", "#EF4444", "#6366F1"],
+    "typography": {
+      "font_family": "Inter, Sans-serif",
+      "weight": "800",
+      "style": "data_visualization"
+    },
+    "composition_rules": {
+      "rule_of_thirds": true,
+      "balance": "asymmetric",
+      "focus_point": "center",
+      "negative_space": "moderate"
+    },
+    "lighting_style": {
+      "type": "artificial",
+      "direction": "front",
+      "intensity": "soft",
+      "time_of_day": "midday"
+    },
+    "aesthetic_principles": [
+      "informational_hierarchy",
+      "modern_flat_design",
+      "data_driven_visuals",
+      "iconographic"
+    ],
+    "artistic_influences": [
+      "Modern Web UI",
+      "Data Visualization Design",
+      "Flat Illustration"
+    ]
+  },
+  "technical_settings": {
+    "model": "dall-e-3",
+    "aspect_ratio": "9:16",
+    "quality_preset": "hd",
+    "output_format": "png",
+    "style_consistency": {
+      "seed_management": true,
+      "reference_strength": 0.8,
+      "variation_tolerance": 0.2
+    }
+  },
+  "prompt_engineering": {
+    "structure_template": "Infographic layout about [SUBJECT], including charts, icons, and structured data visualization, modern flat vector style, vibrant [COLORS], professional educational design",
+    "negative_prompts": [
+      "photorealistic",
+      "low resolution",
+      "messy",
+      "cluttered",
+      "hand-drawn",
+      "unstructured"
+    ],
+    "enhancement_keywords": [
+      "vector icons",
+      "percentage charts",
+      "process flow",
+      "high-contrast typography",
+      "clean layout"
+    ],
+    "consistency_modifiers": [
+      "maintain_flat_design",
+      "preserve_logical_flow",
+      "vibrant_professional_tones"
+    ]
+  },
+  "metadata": {
+    "created_date": "2026-01-24",
+    "version": "1.0",
+    "author": "opencode",
+    "tags": ["infographic", "data", "visualization", "flat"],
+    "description": "Modern and structured infographic aesthetic for data visualization"
+  }
+}

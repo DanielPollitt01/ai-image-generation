@@ -1,0 +1,74 @@
+{
+  "visual_identity": {
+    "color_palette": ["#FFFFFF", "#000000", "#3B82F6", "#EF4444", "#10B981"],
+    "typography": {
+      "font_family": "Arial, Sans-serif",
+      "weight": "bold",
+      "style": "technical_labels"
+    },
+    "composition_rules": {
+      "rule_of_thirds": false,
+      "balance": "symmetric",
+      "focus_point": "center",
+      "negative_space": "extensive"
+    },
+    "lighting_style": {
+      "type": "artificial",
+      "direction": "front",
+      "intensity": "hard",
+      "time_of_day": "midday"
+    },
+    "aesthetic_principles": [
+      "isomedric_projection",
+      "technical_precision",
+      "schematic_clarity",
+      "clean_lines"
+    ],
+    "artistic_influences": [
+      "ISO Standards",
+      "CAD Blueprints",
+      "Technical Illustration"
+    ]
+  },
+  "technical_settings": {
+    "model": "dall-e-3",
+    "aspect_ratio": "4:3",
+    "quality_preset": "hd",
+    "output_format": "png",
+    "style_consistency": {
+      "seed_management": true,
+      "reference_strength": 0.95,
+      "variation_tolerance": 0.05
+    }
+  },
+  "prompt_engineering": {
+    "structure_template": "Professional technical diagram of [SUBJECT], isometric view, schematic illustration, annotated labels, flat vector style, white background, high-precision lines",
+    "negative_prompts": [
+      "photorealistic",
+      "shading",
+      "gradients",
+      "artistic blur",
+      "complex textures",
+      "3d render style"
+    ],
+    "enhancement_keywords": [
+      "cross-section view",
+      "exploded view",
+      "blueprint aesthetic",
+      "mathematical precision",
+      "orthographic projection"
+    ],
+    "consistency_modifiers": [
+      "maintain_flat_vector_style",
+      "preserve_sharp_outlines",
+      "clean_white_background"
+    ]
+  },
+  "metadata": {
+    "created_date": "2026-01-24",
+    "version": "1.0",
+    "author": "opencode",
+    "tags": ["technical", "diagram", "schematic", "vector"],
+    "description": "Clean and precise technical diagram aesthetic for schematics and illustrations"
+  }
+}

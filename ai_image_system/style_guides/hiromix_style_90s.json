@@ -1,0 +1,83 @@
+{
+  "visual_identity": {
+    "color_palette": ["#FADADD", "#B0E0E6", "#FFFACD", "#E6E6FA", "#D3D3D3"],
+    "typography": {
+      "font_family": "Helvetica, sans-serif",
+      "weight": "normal",
+      "style": "snapshot_caption"
+    },
+    "composition_rules": {
+      "rule_of_thirds": false,
+      "balance": "asymmetric",
+      "focus_point": "center",
+      "negative_space": "moderate"
+    },
+    "lighting_style": {
+      "type": "natural",
+      "direction": "front",
+      "intensity": "soft",
+      "time_of_day": "midday"
+    },
+    "aesthetic_principles": [
+      "lo-fi",
+      "grainy_film",
+      "candid_everyday",
+      "youthful_femininity",
+      "washed_out_pastels"
+    ],
+    "artistic_influences": [
+      "Hiromix",
+      "1990s Japanese photography",
+      "Girly photo culture",
+      "Lomography"
+    ]
+  },
+  "technical_settings": {
+    "model": "dall-e-3",
+    "aspect_ratio": "4:3",
+    "quality_preset": "standard",
+    "output_format": "png",
+    "style_consistency": {
+      "seed_management": true,
+      "reference_strength": 0.7,
+      "variation_tolerance": 0.3
+    }
+  },
+  "prompt_engineering": {
+    "structure_template": "Intimate candid snapshot of [SUBJECT] in [ENVIRONMENT] using Hiromix style, [STYLE_DETAILS]",
+    "negative_prompts": [
+      "professional photography",
+      "sharp focus",
+      "high contrast",
+      "vivid saturated colors",
+      "studio lighting",
+      "posed portraits",
+      "perfect composition",
+      "digital clarity",
+      "modern clean aesthetic",
+      "heavily edited",
+      "polished"
+    ],
+    "enhancement_keywords": [
+      "soft grainy film photography",
+      "washed out pastel colors",
+      "dreamy lo-fi aesthetic",
+      "spontaneous composition",
+      "nostalgic 1990s Tokyo vibe",
+      "natural lighting with lens flare",
+      "personal diary feel",
+      "amateur snapshot quality"
+    ],
+    "consistency_modifiers": [
+      "maintain_film_grain",
+      "preserve_pastel_palette",
+      "candid_snapshot_pose"
+    ]
+  },
+  "metadata": {
+    "created_date": "2026-01-24",
+    "version": "1.0",
+    "author": "opencode",
+    "description": "Nostalgic 1990s Tokyo snapshot style inspired by Hiromix. Soft colors, film grain, and candid moments."
+  }
+}

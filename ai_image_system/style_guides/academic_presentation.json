@@ -1,0 +1,74 @@
+{
+  "visual_identity": {
+    "color_palette": ["#451A03", "#78350F", "#FDE68A", "#F3F4F6", "#1F2937"],
+    "typography": {
+      "font_family": "Crimson Text, serif",
+      "weight": "400",
+      "style": "scholarly"
+    },
+    "composition_rules": {
+      "rule_of_thirds": true,
+      "balance": "symmetric",
+      "focus_point": "center",
+      "negative_space": "moderate"
+    },
+    "lighting_style": {
+      "type": "natural",
+      "direction": "front",
+      "intensity": "soft",
+      "time_of_day": "golden_hour"
+    },
+    "aesthetic_principles": [
+      "academic_warmth",
+      "traditional",
+      "intellectual_ambiance",
+      "organized_chaos"
+    ],
+    "artistic_influences": [
+      "Dark Academia",
+      "Classical Library Design",
+      "Research Documentation"
+    ]
+  },
+  "technical_settings": {
+    "model": "dall-e-3",
+    "aspect_ratio": "16:9",
+    "quality_preset": "hd",
+    "output_format": "png",
+    "style_consistency": {
+      "seed_management": true,
+      "reference_strength": 0.75,
+      "variation_tolerance": 0.25
+    }
+  },
+  "prompt_engineering": {
+    "structure_template": "Academic [SCENE] featuring [SUBJECT], warm lighting, leather-bound books, scholarly atmosphere, rich textures, golden hour tones",
+    "negative_prompts": [
+      "bright neon",
+      "futuristic",
+      "modern minimalist",
+      "stark white",
+      "digital UI",
+      "high-tech"
+    ],
+    "enhancement_keywords": [
+      "parchment texture",
+      "wood grain",
+      "soft bokeh",
+      "detailed engravings",
+      "dust motes in sunlight"
+    ],
+    "consistency_modifiers": [
+      "maintain_warm_tones",
+      "preserve_textural_depth",
+      "scholarly_framing"
+    ]
+  },
+  "metadata": {
+    "created_date": "2026-01-24",
+    "version": "1.0",
+    "author": "opencode",
+    "tags": ["academic", "books", "warm", "library"],
+    "description": "Warm and intellectual academic presentation aesthetic"
+  }
+}

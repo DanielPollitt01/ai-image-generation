@@ -1,0 +1,19 @@
+{
+  "name": "tokyo_90s_urban",
+  "environment": {
+    "setting": "urban",
+    "location_type": "Tokyo street corner",
+    "atmosphere": "nostalgic, everyday"
+  },
+  "composition": {
+    "shot_type": "medium",
+    "angle": "eye_level",
+    "background": "vending machines, power lines, convenience store"
+  },
+  "props": ["disposable camera", "beverage can", "plastic bag"],
+  "metadata": {
+    "created_date": "2026-01-24",
+    "author": "opencode",
+    "version": "1.0"
+  }
+}

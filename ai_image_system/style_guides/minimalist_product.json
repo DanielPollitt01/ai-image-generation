@@ -1,0 +1,74 @@
+{
+  "visual_identity": {
+    "color_palette": ["#FFFFFF", "#F3F4F6", "#E5E7EB", "#D1D5DB", "#9CA3AF"],
+    "typography": {
+      "font_family": "SF Pro Display, Sans-serif",
+      "weight": "300",
+      "style": "minimalist_clean"
+    },
+    "composition_rules": {
+      "rule_of_thirds": true,
+      "balance": "symmetric",
+      "focus_point": "center",
+      "negative_space": "extensive"
+    },
+    "lighting_style": {
+      "type": "artificial",
+      "direction": "front",
+      "intensity": "soft",
+      "time_of_day": "midday"
+    },
+    "aesthetic_principles": [
+      "minimalism",
+      "purity",
+      "geometric_simplicity",
+      "high_key"
+    ],
+    "artistic_influences": [
+      "Apple Design",
+      "Dieter Rams",
+      "Industrial Design"
+    ]
+  },
+  "technical_settings": {
+    "model": "dall-e-3",
+    "aspect_ratio": "1:1",
+    "quality_preset": "hd",
+    "output_format": "png",
+    "style_consistency": {
+      "seed_management": true,
+      "reference_strength": 0.85,
+      "variation_tolerance": 0.15
+    }
+  },
+  "prompt_engineering": {
+    "structure_template": "Studio product photography of [SUBJECT] on [COLORS] background, minimalist composition, soft diffused lighting, clean edges, premium commercial quality",
+    "negative_prompts": [
+      "clutter",
+      "busy background",
+      "vibrant colors",
+      "rough texture",
+      "organic chaos",
+      "amateur"
+    ],
+    "enhancement_keywords": [
+      "clean silhouette",
+      "subtle shadows",
+      "matte finish",
+      "high-end commercial",
+      "neutral tones"
+    ],
+    "consistency_modifiers": [
+      "maintain_white_space",
+      "preserve_sharp_edges",
+      "uniform_lighting"
+    ]
+  },
+  "metadata": {
+    "created_date": "2026-01-24",
+    "version": "1.0",
+    "author": "opencode",
+    "tags": ["minimalist", "product", "clean", "white"],
+    "description": "Clean, distraction-free minimalist product aesthetic"
+  }
+}

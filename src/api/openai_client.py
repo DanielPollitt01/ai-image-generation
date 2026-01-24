@@ -25,8 +25,7 @@ class ImageGenerationRequest:
     n: int = 1
     size: str = "1024x1024"
     quality: str = "hd"
-    style: str = "vivid"
-    response_format: str = "b64_json"
+    style: str = "natural"
     seed: Optional[int] = None
 
 
@@ -39,7 +38,7 @@ class ImageGenerationResponse:
 
 
 class OpenAIImageGenerator:
-    """Handles image generation using OpenAI's GPT-Image-1.5 model"""
+    """Handles image generation using OpenAI's GPT-Image-1.5 and DALL-E models"""
     
     def __init__(self, api_key: Optional[str] = None):
         """Initialize the OpenAI client
@@ -55,7 +54,7 @@ class OpenAIImageGenerator:
         self.client = openai.OpenAI(api_key=self.api_key)
     
     def generate_image(self, request: ImageGenerationRequest) -> ImageGenerationResponse:
-        """Generate an image using GPT-Image-1.5
+        """Generate an image using OpenAI image models (GPT-Image-1.5 or DALL-E)
         
         Args:
             request: Image generation request data
@@ -74,26 +73,29 @@ class OpenAIImageGenerator:
                 "model": request.model,
                 "prompt": request.prompt,
                 "n": request.n,
-                "size": request.size,
-                "quality": request.quality,
-                "style": request.style,
-                "response_format": request.response_format
+                "size": request.size
             }
             
-            # Add seed if provided for reproducibility
+            # Add optional parameters based on model support
+            # gpt-image-1.5 may not support quality/style parameters
+            if request.model.startswith("dall-e"):
+                params["quality"] = request.quality
+                params["style"] = request.style
+            
+            # Add seed if provided for reproducibility (if supported by model)
             if request.seed is not None:
                 params["seed"] = request.seed
             
             # Make the API call
             response = self.client.images.generate(**params)
             
-            # Extract base64 images from response
+            # Extract images from response (URLs or base64)
             images = []
             for item in response.data:
-                if hasattr(item, 'b64_json') and item.b64_json:
-                    images.append(item.b64_json)
-                elif hasattr(item, 'url') and item.url:
+                if hasattr(item, 'url') and item.url:
                     images.append(item.url)
+                elif hasattr(item, 'b64_json') and item.b64_json:
+                    images.append(item.b64_json)
             
             # Get revised prompt if available
             revised_prompt = None

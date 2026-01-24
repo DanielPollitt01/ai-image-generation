@@ -1,0 +1,74 @@
+{
+  "visual_identity": {
+    "color_palette": ["#000000", "#1A1A1A", "#4D4D4D", "#CCCCCC", "#FFFFFF"],
+    "typography": {
+      "font_family": "Courier New, serif",
+      "weight": "bold",
+      "style": "typewriter"
+    },
+    "composition_rules": {
+      "rule_of_thirds": true,
+      "balance": "asymmetric",
+      "focus_point": "golden_ratio",
+      "negative_space": "extensive"
+    },
+    "lighting_style": {
+      "type": "artificial",
+      "direction": "side",
+      "intensity": "hard",
+      "time_of_day": "night"
+    },
+    "aesthetic_principles": [
+      "high_contrast",
+      "chiaroscuro",
+      "moody_atmosphere",
+      "gritty_realism"
+    ],
+    "artistic_influences": [
+      "Classic Hollywood Noir",
+      "Raymond Chandler",
+      "German Expressionism"
+    ]
+  },
+  "technical_settings": {
+    "model": "dall-e-3",
+    "aspect_ratio": "4:3",
+    "quality_preset": "hd",
+    "output_format": "png",
+    "style_consistency": {
+      "seed_management": true,
+      "reference_strength": 0.9,
+      "variation_tolerance": 0.1
+    }
+  },
+  "prompt_engineering": {
+    "structure_template": "Classic black and white film noir [SCENE] with [SUBJECT], dramatic chiaroscuro lighting, hard shadows, smoky atmosphere, 1940s detective aesthetic",
+    "negative_prompts": [
+      "color",
+      "vibrant",
+      "modern",
+      "bright",
+      "cheerful",
+      "digital art style"
+    ],
+    "enhancement_keywords": [
+      "film grain",
+      "cinematic shadows",
+      "venetian blind shadows",
+      "foggy night",
+      "low-key lighting"
+    ],
+    "consistency_modifiers": [
+      "pure_black_and_white",
+      "preserve_hard_shadows",
+      "vintage_film_look"
+    ]
+  },
+  "metadata": {
+    "created_date": "2026-01-24",
+    "version": "1.0",
+    "author": "opencode",
+    "tags": ["noir", "vintage", "bw", "detective"],
+    "description": "Authentic 1940s film noir aesthetic with high-contrast monochrome lighting"
+  }
+}
