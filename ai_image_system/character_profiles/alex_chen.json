@@ -27,7 +27,7 @@
     }
   },
   "clothing_consistency": {
-    "style_preference": "business_casual",
+    "style_preference": "business",
     "color_palette": ["navy", "gray", "white", "black", "light_blue"],
     "signature_items": ["apple_watch", "silver_ring", "minimalist_necklace"],
     "avoid_items": ["bright_colors", "large_logos", "distressed_clothing"],
@@ -37,7 +37,7 @@
     }
   },
   "personality_expressions": {
-    "default_expression": "confident_approachable",
+    "default_expression": "confident",
     "emotional_range": ["subtle_smile", "focused_gaze", "relaxed_calm", "thoughtful_concentration"],
     "body_language": {
       "hand_position": "natural_at_sides|gesturing_naturally",

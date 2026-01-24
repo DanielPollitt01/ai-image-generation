@@ -3,23 +3,23 @@
   "character_id": "unique_character_identifier",
   "visual_consistency": {
     "facial_features": {
-      "face_shape": "oval|round|square|heart",
-      "eye_color": "blue|brown|green|hazel|gray",
-      "eye_shape": "almond|round|hooded|monolid",
-      "nose_type": "straight|aquiline|button|wide",
-      "mouth_shape": "full|thin|wide|small",
-      "jawline": "defined|soft|angular|rounded"
+      "face_shape": "oval",
+      "eye_color": "brown",
+      "eye_shape": "almond",
+      "nose_type": "straight",
+      "mouth_shape": "full",
+      "jawline": "defined"
     },
     "hair": {
-      "color": "natural_blonde|dark_brown|black|red|gray",
-      "style": "short|medium|long|buzzed|styled",
-      "texture": "straight|wavy|curly|coily",
-      "consistency_notes": "always_parted_left", "slightly_messy"
+      "color": "dark_brown",
+      "style": "medium",
+      "texture": "straight",
+      "consistency_notes": ["always_parted_left", "slightly_messy"]
     },
     "body_type": {
-      "height": "tall|average|short",
-      "build": "slender|athletic|stocky|muscular",
-      "posture": "upright|relaxed|confident|casual"
+      "height": "average",
+      "build": "athletic",
+      "posture": "confident"
     },
     "age_appearance": {
       "age_range": "25-35",
@@ -27,7 +27,7 @@
     }
   },
   "clothing_consistency": {
-    "style_preference": "casual|formal|business|sporty|artistic",
+    "style_preference": "casual",
     "color_palette": ["navy", "gray", "white", "black"],
     "signature_items": ["leather_watch", "silver_ring"],
     "avoid_items": ["bright_colors", "logos", "patterns"],
@@ -37,7 +37,7 @@
     }
   },
   "personality_expressions": {
-    "default_expression": "confident|approachable|thoughtful|energetic",
+    "default_expression": "confident",
     "emotional_range": ["subtle_smile", "focused_gaze", "relaxed_calm"],
     "body_language": {
       "hand_position": "natural_at_sides|gesturing|in_pockets",

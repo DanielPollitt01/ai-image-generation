@@ -16,7 +16,7 @@ logger = logging.getLogger(__name__)
 class SchemaValidator:
     """Validates JSON files against schemas"""
     
-    def __init__(self, schemas_dir: Optional[str] = None):
+    def __init__(self, schemas_dir: Optional[str | Path] = None):
         """Initialize schema validator
         
         Args:
@@ -24,9 +24,10 @@ class SchemaValidator:
         """
         if schemas_dir is None:
             current_dir = Path(__file__).parent.parent.parent
-            schemas_dir = current_dir / "ai_image_system" / "schemas"
+            self.schemas_dir: Path = current_dir / "ai_image_system" / "schemas"
+        else:
+            self.schemas_dir: Path = Path(schemas_dir)
         
-        self.schemas_dir = Path(schemas_dir)
         self.schemas = {}
         self._load_schemas()
     
@@ -57,7 +58,7 @@ class SchemaValidator:
         """
         return self.schemas.get(schema_name)
     
-    def validate_file(self, file_path: str, schema_name: str) -> tuple[bool, List[str]]:
+    def validate_file(self, file_path: str | Path, schema_name: str) -> tuple[bool, List[str]]:
         """Validate a JSON file against a schema
         
         Args:
@@ -67,10 +68,10 @@ class SchemaValidator:
         Returns:
             Tuple of (is_valid, error_messages)
         """
-        file_path = Path(file_path)
+        path = Path(file_path)
         
-        if not file_path.exists():
-            return False, [f"File not found: {file_path}"]
+        if not path.exists():
+            return False, [f"File not found: {path}"]
         
         if schema_name not in self.schemas:
             return False, [f"Schema not found: {schema_name}"]
@@ -78,24 +79,24 @@ class SchemaValidator:
         schema = self.schemas[schema_name]
         
         try:
-            with open(file_path, 'r') as f:
+            with open(path, 'r') as f:
                 data = json.load(f)
             
             validate(instance=data, schema=schema)
-            logger.info(f"Validation successful: {file_path} against {schema_name}")
+            logger.info(f"Validation successful: {path} against {schema_name}")
             return True, []
             
         except ValidationError as e:
             error_msg = f"Validation error at {e.absolute_path}: {e.message}"
-            logger.error(f"Validation failed for {file_path}: {error_msg}")
+            logger.error(f"Validation failed for {path}: {error_msg}")
             return False, [error_msg]
         except json.JSONDecodeError as e:
             error_msg = f"JSON decode error: {e}"
-            logger.error(f"Invalid JSON in {file_path}: {error_msg}")
+            logger.error(f"Invalid JSON in {path}: {error_msg}")
             return False, [error_msg]
         except Exception as e:
             error_msg = f"Unexpected error: {e}"
-            logger.error(f"Error validating {file_path}: {error_msg}")
+            logger.error(f"Error validating {path}: {error_msg}")
             return False, [error_msg]
     
     def validate_data(self, data: Dict[str, Any], schema_name: str) -> tuple[bool, List[str]]:
@@ -168,7 +169,7 @@ class SchemaValidator:
         """
         return self.validate_file(character_path, "character_profile_schema")
     
-    def validate_directory(self, directory_path: str, file_pattern: str = "*.json", schema_mapping: Optional[Dict[str, str]] = None) -> Dict[str, tuple[bool, List[str]]]:
+    def validate_directory(self, directory_path: str | Path, file_pattern: str = "*.json", schema_mapping: Optional[Dict[str, str]] = None) -> Dict[str, tuple[bool, List[str]]]:
         """Validate multiple files in a directory
         
         Args:
@@ -179,11 +180,11 @@ class SchemaValidator:
         Returns:
             Dictionary mapping file paths to validation results
         """
-        directory_path = Path(directory_path)
+        path = Path(directory_path)
         results = {}
         
-        if not directory_path.exists():
-            logger.error(f"Directory not found: {directory_path}")
+        if not path.exists():
+            logger.error(f"Directory not found: {path}")
             return results
         
         # Default schema mapping if not provided
@@ -194,7 +195,7 @@ class SchemaValidator:
                 "*scene*": "scene_template_schema"
             }
         
-        for file_path in directory_path.glob(file_pattern):
+        for file_path in path.glob(file_pattern):
             # Determine which schema to use based on filename
             schema_name = None
             for pattern, schema in schema_mapping.items():
@@ -203,7 +204,7 @@ class SchemaValidator:
                     break
             
             if schema_name:
-                results[str(file_path)] = self.validate_file(str(file_path), schema_name)
+                results[str(file_path)] = self.validate_file(file_path, schema_name)
             else:
                 logger.warning(f"No schema mapping found for file: {file_path}")
                 results[str(file_path)] = (False, ["No schema mapping found"])

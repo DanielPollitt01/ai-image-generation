@@ -5,10 +5,14 @@ OpenAI API integration for GPT-Image-1.5
 import os
 import json
 from typing import List, Dict, Any, Optional
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 import openai
+from dotenv import load_dotenv
 from pathlib import Path
 import logging
+
+# Load environment variables from .env file
+load_dotenv()
 
 logger = logging.getLogger(__name__)
 
@@ -31,7 +35,7 @@ class ImageGenerationResponse:
     """Response data from image generation"""
     images: List[str]  # Base64 encoded images
     revised_prompt: Optional[str] = None
-    metadata: Dict[str, Any] = None
+    metadata: Dict[str, Any] = field(default_factory=dict)
 
 
 class OpenAIImageGenerator:

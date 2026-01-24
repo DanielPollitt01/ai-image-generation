@@ -1,6 +1,6 @@
 {
   "visual_identity": {
-    "color_palette": ["#hex", "#hex", "#hex"],
+    "color_palette": ["#000000", "#FFFFFF", "#808080"],
     "typography": {
       "font_family": "...",
       "weight": "...",
@@ -8,15 +8,15 @@
     },
     "composition_rules": {
       "rule_of_thirds": true,
-      "balance": "symmetric|asymmetric",
-      "focus_point": "center|golden_ratio",
-      "negative_space": "minimal|moderate|extensive"
+      "balance": "asymmetric",
+      "focus_point": "golden_ratio",
+      "negative_space": "moderate"
     },
     "lighting_style": {
-      "type": "natural|artificial|mixed",
-      "direction": "front|back|side|dramatic",
-      "intensity": "soft|medium|hard",
-      "time_of_day": "golden_hour|midday|blue_hour|night"
+      "type": "natural",
+      "direction": "dramatic",
+      "intensity": "medium",
+      "time_of_day": "golden_hour"
     },
     "aesthetic_principles": [
       "minimalism",
@@ -36,23 +36,23 @@
       "name": "character_name",
       "physical_traits": {
         "age_range": "25-35",
-        "gender": "male|female|non_binary",
+        "gender": "non_binary",
         "ethnicity": "...",
         "distinctive_features": ["...", "..."],
         "body_type": "...",
-        "height": "tall|average|short",
-        "build": "slender|athletic|stocky"
+        "height": "average",
+        "build": "athletic"
       },
       "clothing_style": {
         "primary_colors": ["...", "..."],
-        "style": "casual|formal|business|sporty",
+        "style": "business",
         "accessories": ["...", "..."],
         "consistency_rules": ["always_wears_watch", "prefers_blue_tones"]
       },
       "personality": {
-        "expression_style": "confident|thoughtful|energetic|calm",
-        "posture": "upright|relaxed|dynamic",
-        "gaze_direction": "direct|averted|dreamy"
+        "expression_style": "confident",
+        "posture": "upright",
+        "gaze_direction": "direct"
       }
     }
   ],
@@ -60,14 +60,14 @@
     {
       "name": "template_name",
       "environment": {
-        "setting": "indoor|outdoor|urban|natural",
-        "location_type": "office|cafe|park|studio",
-        "atmosphere": "professional|casual|intimate|energetic"
+        "setting": "indoor",
+        "location_type": "office",
+        "atmosphere": "professional"
       },
       "composition": {
-        "shot_type": "close_up|medium|wide|establishing",
-        "angle": "eye_level|low_angle|high_angle|dutch",
-        "background": "minimal|detailed|blurred|focused"
+        "shot_type": "medium",
+        "angle": "eye_level",
+        "background": "focused"
       },
       "props": ["...", "..."],
       "lighting_setup": {
